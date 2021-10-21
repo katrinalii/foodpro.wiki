@@ -27,10 +27,10 @@ The system is focusing on reducing food waste by reminding people about the shel
 ### Interaction Paradigms
 - Mobile devices - Send instructions on the mobile app
 
-### Interaction Modes
-- Tapping:
+### Social & Mobile
+* Social - The chat and food sharing features show what makes it different and special from other competing products.
 
-- Scrolling:
+* Mobility - Users can form their own groups and also know the status of their friends' food, a feature that is hardly available in current food logging or date reminding applications.
 
 
 ### Interaction Metaphors
