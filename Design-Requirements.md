@@ -14,9 +14,17 @@ The food list can be created manually or by scanning a barcode. The food that ha
 
 In addition, the app can help users make decisions to help deal with food that may have been over-purchased before and may expire soon. By sliding a specific item on the food list, users can choose to cook or share it with friends in need before it expired. As the latter is not only about privacy and security, but also related to food safety issues, communication and sharing are limited to trusted acquaintances and friends added by the user.
 
+### Social & Mobile
+* Social - The chat and food sharing features show what makes it different and special from other competing products.
+
+* Mobile - Users can form their own groups and also know the status of their friends' food, a feature that is hardly available in current food logging or date reminding applications.
+
+### Target Users
+The main user group is people who want to use tools to help them manage their food and avoid food waste by reminding them according to shelf life. Especially for those who live alone or shared house with a small number of people, because it is more difficult for them to deal with the food if they have bought too many.
+
 ## Conceptual Model
 ### Aim
-Through questionnaires and interviews I found that the main cause of the problem is not only single overconsumption, but sometimes they don't know what food they have at home, which leads to repeat purchases. In this case it is important to have a simple and straightforward food list, and to think about what to do with the food to avoid waste. The technology used in the design approach aims to increase the awareness of food saving by reminder functions and provide suggestions as well as practical solutions to change people’s negative habits and reduce food waste in shared house. 
+Through questionnaires and interviews, I found that the main cause of the problem is not only single overconsumption, but sometimes they don't know what food they have at home, which leads to repeat purchases. In this case, it is important to have a simple and straightforward food list and to think about what to do with the food to avoid waste. The technology used in the design approach aims to increase the awareness of food saving by reminder functions and provide suggestions as well as practical solutions to change people’s negative habits and reduce food waste in shared house. 
 
 ### Problem Statement
 Design and develop a mobile application to help people record food information include produced and expired dates by scanning as well as reminding them to consume on time or share with others to reduce food waste caused by unawareness.
@@ -26,12 +34,6 @@ The system is focusing on reducing food waste by reminding people about the shel
 
 ### Interaction Paradigms
 - Mobile devices - Send instructions on the mobile app
-
-### Social & Mobile
-* Social - The chat and food sharing features show what makes it different and special from other competing products.
-
-* Mobility - Users can form their own groups and also know the status of their friends' food, a feature that is hardly available in current food logging or date reminding applications.
-
 
 ### Interaction Metaphors
 - House in the menu bar - homepage
@@ -73,14 +75,13 @@ The system is focusing on reducing food waste by reminding people about the shel
 
 ## Design Guidelines
 ### Privacy protection
-Users make their own decision while using the app, there is no mandatory operation, they can decide whether to add friends or not, whether to make their food list/location public, etc.
+* Users make their own decision while using the app, there is no mandatory operation, they can decide whether to add friends or not, whether to make their food list/location public, etc.
 
 ### Metaphor/Icon 
-To avoid user confusion, all the metaphors used must match between the system and the real world.
+* To avoid user confusion and improve usability, all the metaphors used must match between the system and the real world.
 
 ### Navigation  
 * Menu at the bottom of the screen with brief descriptions or clear icons.
 
 ### Colour 
-All colors are consist in system
-Make sure all food information is presented in a consistent format, without misleading.
+* All colors are consistent in the system. Make sure all food information is presented in a consistent format, without misleading.
