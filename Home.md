@@ -1,5 +1,6 @@
 # Conference Posters & Promotional Material
-* ![Poster](IMAGES/poster.png)
+![Poster](https://drive.google.com/file/d/1ha6ex7f4JIONg6kJ61jdadyoql-fVuBb/view?usp=sharing)
+https://drive.google.com/file/d/1ha6ex7f4JIONg6kJ61jdadyoql-fVuBb/view?usp=sharing
 * Video:
 
 # Design Process
