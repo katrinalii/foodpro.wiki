@@ -67,7 +67,7 @@ The system is focusing on reducing food waste by reminding people about the shel
 ### Feature - Contacting with friends for food sharing
 **Description:** When users do not feel like cooking the food on their own and prefer to share it with their friends, they can chat with them to talk about the details. Besides, users can see their friends' food list if they are public, this not only allows them to remind their friends but also a way to see their highlighted food which is prepared for sharing. 
 
-**Rationale:** By adding friends, users are able to check each other's food status if they are public.
+**Rationale:** By adding friends, users are able to check each other's food status if they are public. This is not just a traditional chat tool, but its main purpose is to show your friends their own list of food. If set to public, friends can see the foods you expect to share out and the status of your food (and tell you to eat them quickly if they turn red). Friends who are close or live together can also add groups and choose to share a food list to help remind each other.
 
 **Justifications:**
 According to my research, I found that there are many food-sharing organizations and websites that are successfully attracting a significant number of users. However, due to the different regional and cultural backgrounds, many participants still said they had not heard of similar concepts. Even if they wanted to participate in this activity, it was difficult to contact the relevant organizations. Therefore, turning food sharing into an activity that everyone can participate in if they want to will go some way towards achieving sustainable food consumption.
