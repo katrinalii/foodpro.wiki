@@ -38,10 +38,10 @@ In the very beginning, I was inspired by the smart trash bin proposed by (Altarr
 Several researchers have found school counselors’ attitudes toward the use of technology to be mostly positive, but lower when new technologies are introduced (Carlson et al., 2006; Rainey, Mcglothlin, & Miller, 2008; Steele et al., 2014).
 
 ### Results
-The results of the TAM show that the participants have a high level of approval of the usability and ease of use of foodpro, and they all say that they can manage food more easily. However, the percentage of participants who would continue to use and recommend it to others was not as high, and based on this result I asked four participants at random. Their responses were that it felt more like a personal app or that socializing would cause some embarrassment. Others said they wanted to keep their information separate from their social life and did not want too much exposure even if they were friends. They all said that the recipe feature felt better than the friends feature, and that the reason for this result was supposedly their concern about sharing their food, which included safety issues and the fear that letting friends eat something that was not fresh would affect the relationship (even though the app limits the types of food that can be shared based on shelf life).
+The results of the TAM show that the participants have a high level of approval of the usability and ease of use of foodpro, and they all say that they can manage food more easily. However, the percentage of participants who would continue to use and recommend it to others was not as high, and based on this result I asked four participants at random. Their responses were that it felt more like a personal app or that socializing would cause some embarrassment. Others said they wanted to keep their information separate from their social life and did not want too much exposure even if they were friends. They all said that the recipe feature felt better than the "friend" feature and that the reason for this result was supposedly their concern about sharing their food, which included safety issues and the fear that letting friends eat something that was not fresh would affect the relationship (even though the app limits the types of food that can be shared based on shelf life).
 
 ## Think Aloud
-I wanted to get more detailed user feedback, including what features they specifically liked and what features were relatively less important. I chose Thinking Out Loud as the user testing method for this phase, allowing users to interact with the functional prototype and give specific ideas and comments. To improve the prototype design, I will collect results by arranging different tasks for observation and follow-up questions
+I wanted to get more detailed user feedback, including what features they specifically liked and what features were relatively less important. I chose think aloud as the user testing method for this phase, allowing users to interact with the functional prototype and give specific ideas and comments. To improve the prototype design, I will collect results by arranging different tasks for observation and follow-up questions
 
 * Tasks
 1. Search a food
@@ -52,13 +52,13 @@ I wanted to get more detailed user feedback, including what features they specif
 * Follow-up questions
 1. What do you like most about the app? (Color/Features/Functions etc.)
 2. What do you dislike about the app? (Color/Features/Functions etc.)
-3. Is it easy to complete the task? Which one is the clearest one and which one make you feel confused?
-4. Could you give reasons or explanations towards those situations?
+3. Is it easy to complete the task? Which one is the clearest one and which one makes you feel confused?
+4. Could you give reasons or explanations for those situations?
 5. Is there anything you expect but it doesn't work here?
-6. Any suggestions to the app? (Layout/design/function/navigation etc.)
+6. Any suggestions for the app? (Layout/design/function/navigation etc.)
 
 ### Results
-Unlike the results of the previous tam test, many participants felt that the buddy feature was worth implementing, and that it was great to have a friend to help remind them when they were having trouble thinking about too many food-related issues personally. In addition, due to time issues I was unable to show the photo recognition and buddy features in this prototype, but based on user feedback both were features they were looking forward to. For the available features, participants all said they liked the idea of getting recipes by talking to the robot, as many of the recipes currently on the market include ingredients that are not available at home, and this can cause a degree of frustration in recipe selection. One participant said she had been excited to click on a recipe, only to have to close it after looking at the ingredients needed, and I hope my design will help solve this problem and maximize the use of ingredients already available for cooking, thus helping to solve the problem of excess food piling up.
+Unlike the results of the previous tam test, many participants felt that the buddy feature was worth implementing and that it was great to have a friend to help remind them when they were having trouble thinking about too many food-related issues personally. In addition, due to time issues I was unable to show the photo recognition and buddy features in this prototype, but based on user feedback both were features they were looking forward to. For the available features, participants all said they liked the idea of getting recipes by talking to the robot, as many of the recipes currently on the market include ingredients that are not available at home, and this can cause a degree of frustration in recipe selection. One participant said she had been excited to click on a recipe, only to have to close it after looking at the ingredients needed, and I hope my design will help solve this problem and maximize the use of ingredients already available for cooking, thus helping to solve the problem of excess food piling up.
 
 
 ## References
