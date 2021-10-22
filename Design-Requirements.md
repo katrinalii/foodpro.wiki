@@ -85,3 +85,4 @@ The system is focusing on reducing food waste by reminding people about the shel
 
 ### Colour 
 * All colors are consistent in the system. Make sure all food information is presented in a consistent format, without misleading.
+* I found yellow more joyful and can increase appetite, so I chose it as the theme color for foodpro
