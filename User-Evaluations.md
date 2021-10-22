@@ -38,6 +38,10 @@ In the very beginning, I was inspired by the smart trash bin proposed by (Altarr
 Several researchers have found school counselors’ attitudes toward the use of technology to be mostly positive, but lower when new technologies are introduced (Carlson et al., 2006; Rainey, Mcglothlin, & Miller, 2008; Steele et al., 2014).
 
 ### Results
+![Result](https://drive.google.com/file/d/1sg3BDlxMYD2XBQFZCWfJHms3OgY5Orts/view?usp=sharing)
+https://drive.google.com/file/d/1sg3BDlxMYD2XBQFZCWfJHms3OgY5Orts/view?usp=sharing
+![Result2](https://drive.google.com/file/d/1IFQrOYfcqhxpFUAewnJ_Nt6bsBfFz26k/view?usp=sharing)
+https://drive.google.com/file/d/1IFQrOYfcqhxpFUAewnJ_Nt6bsBfFz26k/view?usp=sharing
 The results of the TAM show that the participants have a high level of approval of the usability and ease of use of foodpro, and they all say that they can manage food more easily. However, the percentage of participants who would continue to use and recommend it to others was not as high, and based on this result I asked four participants at random. Their responses were that it felt more like a personal app or that socializing would cause some embarrassment. Others said they wanted to keep their information separate from their social life and did not want too much exposure even if they were friends. They all said that the recipe feature felt better than the "friend" feature and that the reason for this result was supposedly their concern about sharing their food, which included safety issues and the fear that letting friends eat something that was not fresh would affect the relationship (even though the app limits the types of food that can be shared based on shelf life).
 
 ## Think Aloud
