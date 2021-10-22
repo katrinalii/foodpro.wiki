@@ -45,25 +45,24 @@ The system is focusing on reducing food waste by reminding people about the shel
 ### Feature - Food Logging(List)
 **Description:** Foods are arranged in reverse chronological order according to their expired dates. Added food can be searched by category，the food cards will record when they were added and how long they have left to expire, with the numbers showing different colors depending on the situation. Users can mark food to choose whether to share with friends and if they click the share button, friends can see the food they want to share.
 
-**Rationale:** 
+**Rationale:** The whole homepage is relatively open, users can operate as they wish, and the way to add food is also optional. In addition, to prevent too much food from being difficult to manage, I also added a category search function. Foods are listed from smallest to largest according to their expiration dates, and foods that are about to expire are marked with brighter colors to provide better reminders.
 
 **Justifications:** From the undertaken research and particularly conducted interviews, multiple participants explained that they did not have access to energy usage data that was meaningful or significant to them, and they did not understand their electricity bill when it provided details of kilowatt usage, nor does their electricity company provide visual data such as graphs to display this data in a way that is understandable. Additionally, research has seen that monetary value is an effective motivator to conserving energy.
 
 ### Feature - Recipe Recommendations
 **Description:** Users can decide what to cook based on the state of the food and can get recipes/cooking suggestions by sending messages to the robot. You can get recipes more quickly and solve cooking problems after seeing the more intuitive view of existing ingredients to decide, which helps users to eat them in time.
 
-**Rationale:** 
+**Rationale:** When users decide to cook food that is ready to expire for consumption, they can get the recipe by talking to the robot and simply entering the ingredients they want to use.
  
-**Justifications:**
-
+**Justifications:** For the different needs of different people, I decided to add a recipe recommendation function after analyzing and thinking based on the results of user interviews. Although a single function is more concise, users want an application to have enough reason to exist in the phone, and this is where the design of related functions becomes especially important. For example, a chat application is often paired with the function for sharing moments.
 
 ### Feature - Marking the food
 
 **Description:** Users can mark foods in their food list to give them a "Want to be shared" status, which can be seen by friends if the food list is public.
 
-**Rationale:** 
+**Rationale:** Highlighting foods that you want to be shared in a way that is more familiar to the user can increase the ease of use of the application. Because the whole process is quite simple, just like Instagram's "like", it only takes one tap to get the food seen by friends.
 
-**Justifications:** 
+**Justifications:** I thought of many ways that food could be shared, and users made it clear that how easy an app is to use is an important factor in determining whether they will continue to use it. Directly tapping and swiping on the food card was easy and time-consuming, so adding a shareable sign to guide users to tap on it was my final decision.
 
 ### Feature - Contacting with friends for food sharing
 **Description:** When users do not feel like cooking the food on their own and prefer to share it with their friends, they can chat with them to talk about the details. Besides, users can see their friends' food list if they are public, this not only allows them to remind their friends but also a way to see their highlighted food which is prepared for sharing. 
@@ -71,6 +70,7 @@ The system is focusing on reducing food waste by reminding people about the shel
 **Rationale:** By adding friends, users are able to check each other's food status if they are public.
 
 **Justifications:**
+According to my research, I found that there are many food-sharing organizations and websites that are successfully attracting a significant number of users. However, due to the different regional and cultural backgrounds, many participants still said they had not heard of similar concepts. Even if they wanted to participate in this activity, it was difficult to contact the relevant organizations. Therefore, turning food sharing into an activity that everyone can participate in if they want to will go some way towards achieving sustainable food consumption.
 
 
 ## Design Guidelines
