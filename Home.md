@@ -7,4 +7,4 @@ Video:
 * [Interim Prototype](Interim-Prototype)
 * [User Evaluations](User-Evaluations)
 * [Final Prototype](FinaL-Prototype)
-* [Stand Ups](Conference-Poster-&-Promotional-Material-Managing-IM-Notification-Disruption)
+* [Stand Ups](Stand-Ups)
