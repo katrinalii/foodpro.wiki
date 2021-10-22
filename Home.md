@@ -1,5 +1,6 @@
 # Conference Posters & Promotional Material
-Video:
+* ![Poster](IMAGES/poster.png)
+* Video:
 
 # Design Process
 * [Research](Research)
